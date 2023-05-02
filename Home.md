@@ -10,7 +10,7 @@ _Link to Narrative:_ https://github.com/TCNJ-degoodj/cab-project-3/blob/main/doc
 
 _Link to Diagrams:_ https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/CAB%20Project%20Phase%20III%20-%20New.pdf
 
-**Phase IV:** https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/NEW%20Proposal%20-%20Group%203.pdf
+**Phase IV:** https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/Phase%20IV%20Group%203.pdf
 
 
 
