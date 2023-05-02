@@ -1,8 +1,6 @@
 Welcome to the cab-project-3 wiki!
 
-
-
-Links to Our Collaborative CAB Phases:
+### Links to Our Collaborative CAB Phases:
 
 **Phase II Proposal:** https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/NEW%20Proposal%20-%20Group%203.pdf
 
