@@ -12,5 +12,7 @@ _Link to Diagrams:_ https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs
 
 **Phase IV:** https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/Phase%20IV%20Group%203.pdf
 
+**Final Report:** https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/Phase%20IV%20Report%20-%20Group%203%20.pdf
+
 
 
