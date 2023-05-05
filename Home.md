@@ -16,7 +16,7 @@ _Link to Diagrams:_ https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs
 **Final Report:** https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/Phase%20IV%20Report%20-%20Group%203%20.pdf
 
 
-###YouTube Video Links:
+### YouTube Video Links:
 
 **Phase I Proposal Video:** https://youtu.be/Jb6GZVBKNtI
 (Note: Our original idea changed. This proposal video does not reflect our final project.)
