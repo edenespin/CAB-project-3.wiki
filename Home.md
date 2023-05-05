@@ -11,11 +11,11 @@ The purpose of Phase II was to propose a business plan to make New Jersey more s
 
 **Phase III:** 
 
-The purpose of Phase III was to display the foundation of the database and interface before they were built.
-
 _Link to Narrative:_ https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/Project%20Phase%203.pdf
 
 _Link to Diagrams:_ https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/CAB%20Project%20Phase%20III%20-%20New.pdf
+
+The purpose of Phase III was to display the foundation of the database and interface before they were built.
 
 **Phase IV:** 
 
