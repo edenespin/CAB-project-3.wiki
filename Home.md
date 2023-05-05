@@ -1,5 +1,6 @@
 Welcome to the cab-project-3 wiki!
 
+
 ### Links to Our Collaborative CAB Phases:
 
 **Phase II Proposal:** https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/NEW%20Proposal%20-%20Group%203.pdf
@@ -13,6 +14,12 @@ _Link to Diagrams:_ https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs
 **Phase IV:** https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/Phase%20IV%20Group%203.pdf
 
 **Final Report:** https://github.com/TCNJ-degoodj/cab-project-3/blob/main/docs/Phase%20IV%20Report%20-%20Group%203%20.pdf
+
+
+###YouTube Video Links:
+
+**Phase I Proposal Video:** https://youtu.be/Jb6GZVBKNtI
+(Note: Our original idea changed. This proposal video does not reflect our final project.)
 
 
 
